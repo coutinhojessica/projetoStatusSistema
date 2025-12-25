@@ -4,8 +4,12 @@
     box-sizing: border-box;
 }
 
+body {
+    font-family: monospace;
+}
+
 .container {
-    background-color: rgb(144, 207, 209);
+    background-color: rgb(204, 222, 223);
     height: 100vh;
     display: flex;
     flex-direction: column;
@@ -17,32 +21,82 @@
     font-size: 3rem;
     border-bottom: 2px solid;
     margin-bottom: 30px;
-    font-family: monospace;
 }
 
-.msgBtn{
-    width: 300px;
-    height: 200px;
+.msgBtn {
+    width: 400px;
+    height: 250px;
+    background-color: rgb(182, 187, 187);
     display: flex;
     flex-direction: column;
-    justify-items: center;
-    align-items: center;
+    align-content: center;
+    justify-content: center;
+    border: 3px solid rgb(37, 36, 36);
+    margin-bottom: 20px;
 }
 
 #mensagem {
     height: 100%;
     width: 100%;
     font-size: 2rem;
-    background-color: rgb(182, 187, 187);
-    margin-bottom: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: monospace;
-    border: 3px solid rgb(37, 36, 36);
+    text-align: center;
+    align-content: center;
 }
 
-#btn{
-    width: 10rem;
-    height: 50px;
+#aviso {
+    width: 100%;
+    height: 30px;
+    text-align: center;
+    align-content: center;
+    font-weight: 500;
+}
+
+.btns {
+    display: flex;
+    flex-direction: row;
+    justify-items: center;
+    align-items: center;
+}
+
+#btnStart {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-right: 5px;
+    padding: 5px;
+}
+
+#btnReset {
+    width: 100px;
+    height: 40px;
+    margin-left: 5px;
+}
+
+.historicoSistema {
+    margin-top: 30px;
+    padding-top: 25px;
+    background-color: rgb(115, 121, 121);
+    padding: 5px;
+    width: 50%;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+        overflow-y: auto;
+    scrollbar-color: white black;
+}
+
+.historicoSistema h3{
+    font-weight: 700;
+    padding-bottom: 5px;
+
+}
+
+.historico{
+    margin-top: 5px;
+}
+
+.historicoSistema::-webkit-scrollbar{
+    width: 10px;
 }
